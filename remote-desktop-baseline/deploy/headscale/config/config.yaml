@@ -1,0 +1,101 @@
+# Headscale v0.29.7 config for the remote-desktop tailnet (real VPS).
+# Key names follow config-example.yaml at tag v0.29.7. Same shape as
+# lab/headscale/config.yaml; only addresses, paths and TLS differ.
+#
+# server_url, tls_letsencrypt_hostname, acme_email and derp.server.ipv4/ipv6
+# are overridden from .env via HEADSCALE_* variables (see docker-compose.yml);
+# the values below are placeholders used only if the variables are unset.
+
+server_url: https://headscale.example.com
+listen_addr: 0.0.0.0:443
+# Keep metrics/debug and gRPC on loopback (host networking => VPS loopback).
+metrics_listen_addr: 127.0.0.1:9090
+grpc_listen_addr: 127.0.0.1:50443
+grpc_allow_insecure: false
+
+noise:
+  private_key_path: /var/lib/headscale/noise_private.key
+
+prefixes:
+  v4: 100.64.0.0/10
+  v6: fd7a:115c:a1e0::/48
+  allocation: sequential
+
+derp:
+  server:
+    # Embedded DERP relay on the 443 listener + STUN on udp/3478.
+    enabled: true
+    region_id: 999
+    region_code: "headscale"
+    region_name: "Headscale Embedded DERP"
+    # Only nodes registered on this headscale may relay through it.
+    verify_clients: true
+    stun_listen_addr: "0.0.0.0:3478"
+    private_key_path: /var/lib/headscale/derp_server_private.key
+    automatically_add_embedded_derp_region: true
+    ipv4: ""
+    ipv6: ""
+  # Own relay only: relayed traffic never touches Tailscale Inc. servers, but
+  # this VPS becomes a single point of failure for nodes that cannot connect
+  # directly. For redundancy, use Tailscale's public DERP map as well:
+  #   urls:
+  #     - https://controlplane.tailscale.com/derpmap/default
+  # (traffic stays end-to-end WireGuard-encrypted either way).
+  urls: []
+  paths: []
+  auto_update_enabled: false
+
+# Do not phone home to GitHub on startup; update by bumping the image tag.
+disable_check_updates: true
+
+node:
+  # Applies to untagged (personal) nodes only; tagged nodes never expire.
+  # Every node in this design is tagged, so revoke with `headscale nodes
+  # expire|delete` rather than relying on expiry.
+  expiry: 0
+
+database:
+  type: sqlite
+  sqlite:
+    path: /var/lib/headscale/db.sqlite
+    write_ahead_log: true
+
+# Built-in Let's Encrypt. HTTP-01 needs 80/tcp reachable from the internet.
+# Alternative: TLS-ALPN-01 (validates on 443, so 80 can stay closed).
+acme_url: https://acme-v02.api.letsencrypt.org/directory
+acme_email: ""
+tls_letsencrypt_hostname: ""
+tls_letsencrypt_cache_dir: /var/lib/headscale/cache
+tls_letsencrypt_challenge_type: HTTP-01
+tls_letsencrypt_listen: ":http"
+tls_cert_path: ""
+tls_key_path: ""
+
+log:
+  level: info
+  format: text
+
+policy:
+  mode: file
+  path: /etc/headscale/policy.hujson
+
+dns:
+  magic_dns: true
+  # Must not be the server_url domain or a parent of it.
+  base_domain: rd.internal
+  # Keep each device's own resolvers; MagicDNS still answers *.rd.internal.
+  override_local_dns: false
+  nameservers:
+    global: []
+    split: {}
+  search_domains: []
+  extra_records: []
+
+unix_socket: /var/run/headscale/headscale.sock
+unix_socket_permission: "0770"
+
+logtail:
+  enabled: false
+
+taildrop:
+  enabled: false

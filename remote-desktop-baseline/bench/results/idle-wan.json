@@ -1,0 +1,18 @@
+{
+ "run": "idle-wan",
+ "scenario": "idle",
+ "net": "wan",
+ "moonlight_args": "--bitrate 8000",
+ "seconds": 20.04,
+ "host_cpu_pct_core_sunshine": 79.3,
+ "host_cpu_pct_core_tailscaled": 3.2,
+ "client_cpu_pct_core_moonlight": 75.1,
+ "rx_kbps_tunnel": 1786,
+ "rx_kbps_wire": 2112,
+ "path": "wan: pong from rd-host (100.64.0.1) via 10.99.0.1:41000 in 33ms",
+ "probe": {},
+ "netem_last": [
+  "[client->host] sent 493 lost 7 queue-dropped 0",
+  "[host->client] sent 10084 lost 110 queue-dropped 0"
+ ]
+}

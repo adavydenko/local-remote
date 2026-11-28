@@ -1,0 +1,5 @@
+ml420 PSNR vs host: 34.8843 dB
+ml444 PSNR vs host: 48.9219 dB
+Reinit context to 1920x1088, pix_fmt: yuvj420p
+Reinit context to 1920x1088, pix_fmt: yuvj444p
+poc PSNR vs host: 32.6077 dB

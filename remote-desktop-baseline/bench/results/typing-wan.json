@@ -1,0 +1,35 @@
+{
+ "run": "typing-wan",
+ "scenario": "typing",
+ "net": "wan",
+ "moonlight_args": "--bitrate 8000",
+ "seconds": 20.05,
+ "host_cpu_pct_core_sunshine": 94.2,
+ "host_cpu_pct_core_tailscaled": 3.1,
+ "client_cpu_pct_core_moonlight": 108.9,
+ "rx_kbps_tunnel": 1773,
+ "rx_kbps_wire": 2101,
+ "path": "wan: pong from rd-host (100.64.0.1) via 10.99.0.1:41000 in 33ms",
+ "probe": {
+  "barcode_at": [
+   0,
+   0
+  ],
+  "decode_fail_polls": 0,
+  "duration_s": 20.001021,
+  "fps_barcode": 47.04759822011086,
+  "freezes_over_500ms": 0,
+  "glass_mean_ms": 44.88522848034006,
+  "glass_p50_ms": 45.0,
+  "glass_p95_ms": 53.0,
+  "glass_p99_ms": 56.0,
+  "longest_freeze_ms": 39.907,
+  "poll_grab_mean_us": 436.2845265249062,
+  "polls": 13591,
+  "updates": 941
+ },
+ "netem_last": [
+  "[client->host] sent 537 lost 7 queue-dropped 0",
+  "[host->client] sent 13442 lost 143 queue-dropped 0"
+ ]
+}

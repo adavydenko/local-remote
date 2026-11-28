@@ -1,0 +1,14 @@
+{
+ "run": "idle-lan",
+ "scenario": "idle",
+ "net": "lan",
+ "moonlight_args": "--bitrate 8000",
+ "seconds": 20.03,
+ "host_cpu_pct_core_sunshine": 85.5,
+ "host_cpu_pct_core_tailscaled": 3.5,
+ "client_cpu_pct_core_moonlight": 99.5,
+ "rx_kbps_tunnel": 1772,
+ "rx_kbps_wire": 2083,
+ "path": "lan: pong from rd-host (100.64.0.1) via 10.99.0.2:41641 in 0s",
+ "probe": {}
+}

@@ -1,0 +1,47 @@
+# Headscale v0.29.7 control server with embedded DERP relay + STUN, one container.
+#
+# TLS: headscale's built-in Let's Encrypt client (HTTP-01). No reverse proxy:
+# the embedded DERP relay must be served on the same HTTPS listener as the
+# control API, and headscale already does ACME + renewal itself. If 443 is
+# shared with other sites, put Caddy in front instead (see docs/runbook.md).
+#
+# Public ports (open these in the VPS firewall, nothing else):
+#   80/tcp   ACME HTTP-01 challenge
+#   443/tcp  control API (Noise/TS2021) + DERP relay
+#   3478/udp STUN for the embedded DERP region
+#
+# Usage:
+#   cp .env.example .env && $EDITOR .env
+#   docker compose up -d && docker compose logs -f
+#   docker compose exec headscale headscale users create aleksandr
+#   docker compose kill -s HUP headscale     # reload config/policy.hujson
+services:
+  headscale:
+    image: docker.io/headscale/headscale:v0.29.7
+    container_name: headscale
+    restart: unless-stopped
+    command: serve
+    # Host networking: STUN sees real client addresses, IPv6 works without
+    # Docker ip6tables setup, and headscale binds 80/443/3478 directly.
+    # The image runs as root, so binding <1024 works.
+    network_mode: host
+    read_only: true
+    tmpfs:
+      - /var/run/headscale
+    volumes:
+      - ./config:/etc/headscale:ro
+      - ./data:/var/lib/headscale
+    # headscale reads HEADSCALE_<KEY> env vars ("." -> "_") over config.yaml,
+    # so the domain/IPs live only in .env.
+    environment:
+      HEADSCALE_SERVER_URL: "https://${HEADSCALE_DOMAIN:?set HEADSCALE_DOMAIN in .env}"
+      HEADSCALE_TLS_LETSENCRYPT_HOSTNAME: "${HEADSCALE_DOMAIN}"
+      HEADSCALE_ACME_EMAIL: "${ACME_EMAIL:-}"
+      HEADSCALE_DERP_SERVER_IPV4: "${PUBLIC_IPV4:?set PUBLIC_IPV4 in .env}"
+      HEADSCALE_DERP_SERVER_IPV6: "${PUBLIC_IPV6:-}"
+    healthcheck:
+      test: ["CMD", "headscale", "health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s

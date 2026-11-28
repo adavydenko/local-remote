@@ -1,0 +1,15 @@
+netem: 10.99.0.1:41000 -> 10.99.0.2:41641 | delay 15 ms each way, loss 1%, rate 10 Mbit/s, queue 50 ms
+[host->client] sent 3 lost 0 queue-dropped 0
+[client->host] sent 12 lost 0 queue-dropped 0
+[client->host] sent 45 lost 1 queue-dropped 0
+[host->client] sent 122 lost 2 queue-dropped 0
+[host->client] sent 2004 lost 19 queue-dropped 0
+[client->host] sent 199 lost 3 queue-dropped 0
+[client->host] sent 297 lost 4 queue-dropped 0
+[host->client] sent 4468 lost 45 queue-dropped 0
+[host->client] sent 6907 lost 69 queue-dropped 0
+[client->host] sent 383 lost 5 queue-dropped 0
+[client->host] sent 472 lost 7 queue-dropped 0
+[host->client] sent 9341 lost 100 queue-dropped 0
+[client->host] sent 558 lost 7 queue-dropped 0
+[host->client] sent 11780 lost 127 queue-dropped 0

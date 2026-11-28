@@ -1,0 +1,75 @@
+// Tailnet policy (headscale v0.29.7, Tailscale "grants" syntax).
+// The only thing a client may reach on a host is Moonlight; the Sunshine web
+// UI only from the admin device. A "grants" section switches the tailnet to
+// default-deny, so everything not granted below is dropped.
+// Same grants as lab/headscale/policy.hujson.
+//
+// Identity model: every device is a tagged node.
+//   tag:rd-host    Sunshine hosts      (tagged pre-auth key)
+//   tag:rd-client  Moonlight devices   (tagged pre-auth key, or web login + `headscale nodes tag`)
+//   tag:rd-admin   device allowed to open the Sunshine web UI (give it tag:rd-client too)
+// Reload after editing: docker compose kill -s HUP headscale
+{
+  "tagOwners": {
+    "tag:rd-host": ["aleksandr@"],
+    "tag:rd-client": ["aleksandr@"],
+    "tag:rd-admin": ["aleksandr@"],
+    // "tag:rd-wol": ["aleksandr@"],
+  },
+
+  "grants": [
+    // Moonlight -> Sunshine: 47984 HTTPS (pairing, serverinfo), 47989 HTTP,
+    // 48010 RTSP; 47998 video, 47999 control, 48000 audio.
+    {
+      "src": ["tag:rd-client"],
+      "dst": ["tag:rd-host"],
+      "ip": ["tcp:47984", "tcp:47989", "tcp:48010", "udp:47998-48000"],
+    },
+    // Sunshine web UI (PIN entry, settings).
+    {
+      "src": ["tag:rd-admin"],
+      "dst": ["tag:rd-host"],
+      "ip": ["tcp:47990"],
+    },
+    // Optional: SSH to an always-on LAN node that sends Wake-on-LAN packets.
+    // {
+    //   "src": ["tag:rd-admin"],
+    //   "dst": ["tag:rd-wol"],
+    //   "ip": ["tcp:22"],
+    // },
+  ],
+
+  // Assertions checked by `headscale policy check` and on every reload; a
+  // failing test rejects the new policy (at boot it only logs a warning).
+  // Each "src" tag must already have at least one registered node, otherwise
+  // the test fails with "resolved to no IP addresses": comment out entries
+  // for tags you have not enrolled yet.
+  "tests": [
+    {
+      "src": "tag:rd-client",
+      "proto": "tcp",
+      "accept": ["tag:rd-host:47984", "tag:rd-host:47989", "tag:rd-host:48010"],
+      "deny": ["tag:rd-host:22", "tag:rd-host:445", "tag:rd-host:3389"],
+    },
+    {
+      "src": "tag:rd-client",
+      "proto": "udp",
+      "accept": ["tag:rd-host:47998", "tag:rd-host:47999", "tag:rd-host:48000"],
+    },
+    {
+      "src": "tag:rd-admin",
+      "proto": "tcp",
+      "accept": ["tag:rd-host:47990"],
+    },
+    {
+      // Hosts cannot initiate anything towards clients.
+      "src": "tag:rd-host",
+      "proto": "tcp",
+      "deny": ["tag:rd-client:22", "tag:rd-client:47989"],
+    },
+  ],
+
+  // Optional: random WireGuard port instead of 41641 on every node
+  // (in v0.29 this is a policy option, not a config.yaml key).
+  // "randomizeClientPort": true,
+}

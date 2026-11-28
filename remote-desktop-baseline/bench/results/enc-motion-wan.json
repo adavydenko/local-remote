@@ -1,0 +1,35 @@
+{
+ "run": "enc-motion-wan",
+ "scenario": "motion",
+ "net": "wan",
+ "moonlight_args": "--bitrate 8000",
+ "seconds": 21.67,
+ "host_cpu_pct_core_sunshine": 94.4,
+ "host_cpu_pct_core_tailscaled": 2.7,
+ "client_cpu_pct_core_moonlight": 86.2,
+ "rx_kbps_tunnel": 5242,
+ "rx_kbps_wire": 5844,
+ "path": "wan: pong from rd-host (100.64.0.1) via 10.99.0.1:41000 in 33ms",
+ "probe": {
+  "barcode_at": [
+   0,
+   0
+  ],
+  "decode_fail_polls": 0,
+  "duration_s": 20.000968,
+  "fps_barcode": 47.047722890212114,
+  "freezes_over_500ms": 0,
+  "glass_mean_ms": 53.8692879914984,
+  "glass_p50_ms": 53.0,
+  "glass_p95_ms": 64.0,
+  "glass_p99_ms": 74.0,
+  "longest_freeze_ms": 44.208,
+  "poll_grab_mean_us": 414.5200405151208,
+  "polls": 13822,
+  "updates": 941
+ },
+ "netem_last": [
+  "[client->host] sent 626 lost 7 queue-dropped 0",
+  "[host->client] sent 21870 lost 230 queue-dropped 0"
+ ]
+}

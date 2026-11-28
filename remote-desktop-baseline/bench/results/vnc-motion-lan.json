@@ -1,0 +1,29 @@
+{
+ "run": "vnc-motion-lan",
+ "scenario": "motion",
+ "net": "lan",
+ "moonlight_args": "n/a (TigerVNC)",
+ "seconds": 20.02,
+ "host_cpu_pct_core_sunshine": 11.4,
+ "host_cpu_pct_core_tailscaled": 2.5,
+ "rx_kbps_tunnel": 1841,
+ "path": "lan: pong from rd-host (100.64.0.1) via 10.99.0.2:41641 in 0s",
+ "probe": {
+  "barcode_at": [
+   0,
+   0
+  ],
+  "decode_fail_polls": 0,
+  "duration_s": 20.000809,
+  "fps_barcode": 47.04809690448021,
+  "freezes_over_500ms": 0,
+  "glass_mean_ms": 10.886291179596174,
+  "glass_p50_ms": 12.0,
+  "glass_p95_ms": 16.0,
+  "glass_p99_ms": 18.0,
+  "longest_freeze_ms": 34.083,
+  "poll_grab_mean_us": 128.6278598474748,
+  "polls": 18751,
+  "updates": 941
+ }
+}

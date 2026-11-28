@@ -1,0 +1,16 @@
+== lan_encryption_mode=0, inside WireGuard (ts-host):
+video packets: 429, plaintext RTP header: 429, with H.264 start code + NAL header: 428
+verdict: PLAINTEXT
+== lan_encryption_mode=0, outside WireGuard (eth0): UDP packets by port
+    756 10.99.0.2 > 10.99.0.3.41641:
+     34 10.99.0.3 > 10.99.0.2.41641:
+      4 10.99.0.2 > 10.99.0.1.5351:
+video packets: 0, plaintext RTP header: 0, with H.264 start code + NAL header: 0
+== lan_encryption_mode=2, inside WireGuard (ts-host):
+video packets: 430, plaintext RTP header: 7, with H.264 start code + NAL header: 0
+verdict: ENCRYPTED/opaque
+== lan_encryption_mode=2, outside WireGuard (eth0): UDP packets by port
+    751 10.99.0.2 > 10.99.0.3.41641:
+     34 10.99.0.3 > 10.99.0.2.41641:
+      2 10.99.0.3 > 239.255.255.250.1900:
+video packets: 0, plaintext RTP header: 0, with H.264 start code + NAL header: 0

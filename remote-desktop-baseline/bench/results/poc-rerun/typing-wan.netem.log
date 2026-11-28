@@ -1,0 +1,9 @@
+netem: 127.0.0.1:5433 -> 127.0.0.1:4433 | delay 15 ms each way, loss 1%, rate 10 Mbit/s, queue 50 ms
+[client->host] sent 487 lost 7 queue-dropped 0
+[host->client] sent 506 lost 7 queue-dropped 0
+[host->client] sent 1058 lost 12 queue-dropped 0
+[client->host] sent 1016 lost 12 queue-dropped 0
+[client->host] sent 1555 lost 15 queue-dropped 0
+[host->client] sent 1612 lost 16 queue-dropped 0
+[client->host] sent 2086 lost 19 queue-dropped 0
+[host->client] sent 2165 lost 19 queue-dropped 0

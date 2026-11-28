@@ -1,0 +1,31 @@
+{
+ "run": "derp-motion-derp",
+ "scenario": "motion",
+ "net": "derp",
+ "moonlight_args": "--bitrate 8000",
+ "seconds": 20.04,
+ "host_cpu_pct_core_sunshine": 92.9,
+ "host_cpu_pct_core_tailscaled": 3.5,
+ "client_cpu_pct_core_moonlight": 90.3,
+ "rx_kbps_tunnel": 5223,
+ "rx_kbps_wire": 6166,
+ "path": "derp: pong from rd-host (100.64.0.1) via DERP(lab) in 2ms",
+ "probe": {
+  "barcode_at": [
+   0,
+   0
+  ],
+  "decode_fail_polls": 0,
+  "duration_s": 20.00048,
+  "fps_barcode": 47.04887082710015,
+  "freezes_over_500ms": 0,
+  "glass_mean_ms": 24.639744952178532,
+  "glass_p50_ms": 25.0,
+  "glass_p95_ms": 32.0,
+  "glass_p99_ms": 36.0,
+  "longest_freeze_ms": 41.452,
+  "poll_grab_mean_us": 332.0022292778491,
+  "polls": 14803,
+  "updates": 941
+ }
+}
