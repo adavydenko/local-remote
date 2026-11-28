@@ -1,0 +1,22 @@
+[package]
+name = "host"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.9", features = ["derive"] }
+openh264 = "0.9.10"
+openh264-sys2 = "0.9.10"
+proto = { version = "0.1.0", path = "../proto" }
+quinn = "0.11.12"
+rand = "0.10.4"
+serde_json = "1.0.154"
+tokio = { version = "1.54.1", features = ["full"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2.191"
+x11rb = { version = "0.14.0", features = ["shm", "xtest", "xfixes"] }
+
+[target."cfg(windows)".dependencies]
+windows = { version = "0.62.2", features = ["Win32_Foundation", "Win32_Graphics_Direct3D", "Win32_Graphics_Direct3D11", "Win32_Graphics_Dxgi", "Win32_Graphics_Dxgi_Common", "Win32_Graphics_Gdi", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_WindowsAndMessaging"] }
