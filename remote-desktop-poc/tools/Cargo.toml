@@ -1,0 +1,12 @@
+[package]
+name = "tools"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.9", features = ["derive"] }
+proto = { version = "0.1.0", path = "../proto" }
+rand = "0.10.4"
+tokio = { version = "1.54.1", features = ["full"] }
+x11rb = "0.14.0"

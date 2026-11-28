@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+members = ["proto", "host", "client", "tools", "tilestudy"]
+
+[profile.release]
+debug = 1

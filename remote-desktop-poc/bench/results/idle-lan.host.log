@@ -1,0 +1,4 @@
+host fingerprint: 3b93c0ea3478d1d39ae7733dc913afce308efcf142d4f3dfa1a6cd83d43cb14d
+listening on 0.0.0.0:4433
+connection from 127.0.0.1:55791
+session with rdpoc-client: streaming 1920x1080 @ up to 60 fps
