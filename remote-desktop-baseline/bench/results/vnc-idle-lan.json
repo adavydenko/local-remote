@@ -1,0 +1,12 @@
+{
+ "run": "vnc-idle-lan",
+ "scenario": "idle",
+ "net": "lan",
+ "moonlight_args": "n/a (TigerVNC)",
+ "seconds": 20.01,
+ "host_cpu_pct_core_sunshine": 0.2,
+ "host_cpu_pct_core_tailscaled": 0.1,
+ "rx_kbps_tunnel": 0,
+ "path": "lan: pong from rd-host (100.64.0.1) via 10.99.0.2:41641 in 0s",
+ "probe": {}
+}

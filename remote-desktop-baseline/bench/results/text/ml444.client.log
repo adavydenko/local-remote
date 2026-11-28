@@ -1,0 +1,446 @@
+libEGL warning: DRI3 error: Could not get DRI3 device
+libEGL warning: Ensure your X server supports DRI3 to get accelerated rendering
+00:00:00 - SDL Info (0): Compiled with SDL 2.32.74
+00:00:00 - SDL Info (0): Running with SDL 2.32.74
+00:00:00 - SDL Info (0): SDL3 version: 3.4.18
+00:00:00 - Qt Info: No translation available for "en_US"
+00:00:00 - Qt Info: Loaded unique ID from settings: "3a3e9c30eb7b44ba"
+libEGL warning: DRI3 error: Could not get DRI3 device
+libEGL warning: Ensure your X server supports DRI3 to get accelerated rendering
+00:00:00 - Qt Warning: qrc:/gui/main.qml:13:1: QML ApplicationWindow: ToolTip must be attached to an Item
+00:00:00 - Qt Info: Found "gamecontrollerdb.txt" at ":/data/gamecontrollerdb.txt"
+00:00:00 - SDL Info (0): Loaded 475 new gamepad mappings
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 10.99.0.255:9
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 10.99.0.255:47009
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 10.99.0.255:47998
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 10.99.0.255:47999
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 10.99.0.255:48000
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 10.99.0.255:48002
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 10.99.0.255:48010
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.1:9
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.1:47009
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.1:47998
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.1:47999
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.1:48000
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.1:48002
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.1:48010
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.2:9
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.2:47009
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.2:47998
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.2:47999
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.2:48000
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.2:48002
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.2:48010
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 255.255.255.255:9
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 255.255.255.255:47009
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 255.255.255.255:47998
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 255.255.255.255:47999
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 255.255.255.255:48000
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 255.255.255.255:48002
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 255.255.255.255:48010
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%eth0:9
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%eth0:47009
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%eth0:47998
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%eth0:47999
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%eth0:48000
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%eth0:48002
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%eth0:48010
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%ts-client:9
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%ts-client:47009
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%ts-client:47998
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%ts-client:47999
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%ts-client:48000
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%ts-client:48002
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%ts-client:48010
+00:00:00 - Qt Debug: Current Moonlight version: "6.2.0"
+00:00:00 - Qt Info: "rd-host-lab" is now online at "100.64.0.1:47989"
+00:00:00 - Qt Info: Found "ModeSeven.ttf" at ":/data/ModeSeven.ttf"
+00:00:00 - Qt Warning: QQmlEngine::setContextForObject(): Object already has a QQmlContext
+00:00:00 - SDL Info (0): Qt UI screen is at (0,0)
+00:00:00 - SDL Info (0): SDL found matching display 0
+00:00:00 - Qt Info: Server GPU: ""
+00:00:00 - Qt Info: Server GFE version: "3.23.0.74"
+00:00:00 - SDL Info (0): Video bitrate: 8000 kbps
+00:00:00 - SDL Info (0): Audio channel count: 2
+00:00:00 - SDL Info (0): Audio channel mask: 3
+[W][03206.043341] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03206.043346] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][03206.045388] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03206.045398] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:00 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+00:00:00 - Qt Info: Found "gamecontrollerdb.txt" at ":/data/gamecontrollerdb.txt"
+00:00:00 - SDL Info (0): Loaded 475 new gamepad mappings
+00:00:00 - SDL Info (0): V-sync disabled
+00:00:00 - SDL Warn (0): Vulkan device 'llvmpipe (LLVM 20.1.2, 256 bits)' is a (probably slow) software renderer. Set PLVK_ALLOW_SOFTWARE=1 to allow using this device.
+00:00:00 - SDL Error (0): No suitable Vulkan devices found!
+00:00:00 - SDL Info (0): Using SDL renderer
+00:00:00 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 7(SPS), nal_ref_idc: 3
+00:00:00 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 8(PPS), nal_ref_idc: 3
+00:00:00 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:00 - FFmpeg: [h264 @ 0x5559c36c8340] Decoding VUI
+00:00:00 - FFmpeg: [h264 @ 0x5559c36c8340] Format yuv444p chosen by get_format().
+00:00:00 - FFmpeg: [h264 @ 0x5559c36c8340] Reinit context to 1280x720, pix_fmt: yuv444p
+00:00:00 - FFmpeg: [h264 @ 0x5559c36c8340] no picture 
+00:00:00 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 7(SPS), nal_ref_idc: 3
+00:00:00 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 8(PPS), nal_ref_idc: 3
+00:00:00 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:00 - FFmpeg: [h264 @ 0x5559c36c8340] Decoding VUI
+00:00:00 - FFmpeg: [h264 @ 0x5559c36c8340] no picture 
+00:00:00 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 7(SPS), nal_ref_idc: 3
+00:00:00 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 8(PPS), nal_ref_idc: 3
+00:00:00 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:00 - FFmpeg: [h264 @ 0x5559c36c8340] Decoding VUI
+00:00:00 - SDL Info (0): FFmpeg-based video decoder chosen
+00:00:00 - SDL Info (0): Encoder configured for 4 slices per frame
+00:00:00 - Qt Warning: Your selection to enable remote desktop mouse mode may cause problems in games.
+00:00:00 - Qt Warning: Your settings selection to force software decoding may cause poor streaming performance.
+00:00:00 - Qt Warning: Failed to open audio device. Audio will be unavailable during this session.
+00:00:04 - Qt Info: Found "gamecontrollerdb.txt" at ":/data/gamecontrollerdb.txt"
+00:00:04 - SDL Info (0): Loaded 475 new gamepad mappings
+00:00:04 - Qt Info: Executing request: "https://100.64.0.1:47984/launch?uniqueid=3a3e9c30eb7b44ba&uuid=30e7e5ffb19c450d90714702cbe09fe2&appid=881448767&mode=1920x1080x60&additionalStates=1&sops=1&rikey=REDACTED&rikeyid=REDACTED&localAudioPlayMode=1&surroundAudioInfo=196610&remoteControllersBitmap=0&gcmap=0&gcpersist=0&corever=1"
+00:00:04 - Qt Info: Launch response: "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<root status_code=\"200\"><sessionUrl0>rtspenc://100.64.0.1:48010</sessionUrl0><gamesession>1</gamesession></root>"
+00:00:04 - Qt Info: Found matching interface: "ts-client" "" QFlags<QNetworkInterface::InterfaceFlag>(IsUp|IsRunning|IsPointToPoint|CanMulticast)
+00:00:04 - Qt Info: Interface Type: QNetworkInterface::Virtual
+00:00:04 - Qt Info: Interface MTU: 1280
+00:00:04 - SDL Info (0): RTSP port: 48010
+00:00:04 - SDL Info (0): Initializing platform...
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Resolving host name...
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Initializing audio stream...
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Starting RTSP handshake...
+00:00:04 - SDL Info (0): Reference frame invalidation is not supported by this host
+00:00:04 - SDL Info (0): Audio port: 48000
+00:00:04 - SDL Info (0): Video port: 47998
+00:00:04 - SDL Info (0): Control port: 47999
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Initializing control stream...
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Initializing video stream...
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Initializing input stream...
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Starting control stream...
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Starting video stream...
+00:00:04 - SDL Info (0): Video stream is 1920x1080x60 (format 0x4)
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Starting audio stream...
+[W][03209.930444] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03209.930449] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][03209.931456] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03209.931461] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:04 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Starting input stream...
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Qt UI screen is at (0,0)
+00:00:04 - SDL Info (0): SDL found matching display 0
+00:00:04 - SDL Info (0): Received first video packet after 0 ms
+00:00:04 - SDL Info (0): Found display mode with desktop resolution: 1920x1080x60
+00:00:04 - SDL Info (0): Video decode unit queue overflow
+00:00:04 - SDL Info (0): IDR frame request sent
+00:00:04 - SDL Info (0): Waiting for IDR frame
+00:00:04 - SDL Info (0): Video decode unit queue overflow
+00:00:04 - SDL Info (0): IDR frame request sent
+00:00:04 - SDL Info (0): Waiting for IDR frame
+00:00:05 - SDL Info (0): Received first audio packet after 700 ms
+00:00:05 - SDL Info (0): Initial audio resync period: 500 milliseconds
+00:00:05 - SDL Info (0): Video decode unit queue overflow
+00:00:05 - SDL Info (0): IDR frame request sent
+00:00:05 - SDL Info (0): Waiting for IDR frame
+00:00:05 - SDL Info (0): Video decode unit queue overflow
+00:00:05 - SDL Info (0): IDR frame request sent
+00:00:05 - SDL Info (0): Waiting for IDR frame
+00:00:05 - SDL Warn (0): Unable to set audio thread to high priority: setpriority() failed
+00:00:05 - SDL Info (0): Video decode unit queue overflow
+00:00:05 - SDL Info (0): IDR frame request sent
+00:00:05 - SDL Info (0): Waiting for IDR frame
+00:00:05 - SDL Info (0): Video decode unit queue overflow
+00:00:05 - SDL Info (0): IDR frame request sent
+00:00:05 - SDL Info (0): Waiting for IDR frame
+00:00:06 - SDL Info (0): Video decode unit queue overflow
+00:00:06 - SDL Info (0): IDR frame request sent
+00:00:06 - SDL Info (0): Waiting for IDR frame
+00:00:06 - SDL Info (0): Video decode unit queue overflow
+00:00:06 - SDL Info (0): IDR frame request sent
+00:00:06 - SDL Info (0): Waiting for IDR frame
+[W][03212.171186] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03212.171200] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][03212.172570] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03212.172575] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:06 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+00:00:06 - SDL Info (0): Video decode unit queue overflow
+00:00:06 - SDL Info (0): IDR frame request sent
+00:00:06 - SDL Info (0): Waiting for IDR frame
+00:00:06 - SDL Info (0): Video decode unit queue overflow
+00:00:06 - SDL Info (0): IDR frame request sent
+00:00:06 - SDL Info (0): Waiting for IDR frame
+00:00:07 - SDL Info (0): Video decode unit queue overflow
+00:00:07 - SDL Info (0): IDR frame request sent
+00:00:07 - SDL Info (0): Waiting for IDR frame
+00:00:07 - SDL Info (0): Video decode unit queue overflow
+00:00:07 - SDL Info (0): IDR frame request sent
+00:00:07 - SDL Info (0): Waiting for IDR frame
+[W][03213.170777] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03213.170787] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][03213.172122] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03213.172128] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:07 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+00:00:07 - SDL Info (0): Video decode unit queue overflow
+00:00:07 - SDL Info (0): IDR frame request sent
+00:00:07 - SDL Info (0): Waiting for IDR frame
+00:00:08 - SDL Info (0): Video decode unit queue overflow
+00:00:08 - SDL Info (0): IDR frame request sent
+00:00:08 - SDL Info (0): Waiting for IDR frame
+00:00:08 - SDL Info (0): Video decode unit queue overflow
+00:00:08 - SDL Info (0): IDR frame request sent
+00:00:08 - SDL Info (0): Waiting for IDR frame
+[W][03214.170474] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03214.170486] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][03214.171514] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03214.171519] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:08 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+00:00:08 - SDL Info (0): Video decode unit queue overflow
+00:00:08 - SDL Info (0): IDR frame request sent
+00:00:08 - SDL Info (0): Waiting for IDR frame
+00:00:08 - SDL Info (0): Video decode unit queue overflow
+00:00:08 - SDL Info (0): IDR frame request sent
+00:00:08 - SDL Info (0): Waiting for IDR frame
+00:00:09 - SDL Info (0): Video decode unit queue overflow
+00:00:09 - SDL Info (0): IDR frame request sent
+00:00:09 - SDL Info (0): Waiting for IDR frame
+00:00:09 - SDL Error (5): Time out elapsed after mode switch on display 1 with no window becoming fullscreen; reverting
+00:00:09 - SDL Info (0): Video decode unit queue overflow
+00:00:09 - SDL Info (0): IDR frame request sent
+00:00:09 - SDL Info (0): Waiting for IDR frame
+00:00:09 - SDL Info (0): Recreating renderer for window event: 1 (0 0)
+00:00:09 - SDL Info (0): V-sync disabled
+00:00:09 - SDL Warn (0): Vulkan device 'llvmpipe (LLVM 20.1.2, 256 bits)' is a (probably slow) software renderer. Set PLVK_ALLOW_SOFTWARE=1 to allow using this device.
+00:00:09 - SDL Error (0): No suitable Vulkan devices found!
+libEGL warning: DRI3 error: Could not get DRI3 device
+libEGL warning: Ensure your X server supports DRI3 to get accelerated rendering
+[W][03215.170474] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03215.170486] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][03215.172390] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03215.172396] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:09 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+00:00:09 - SDL Info (0): Frame pacing disabled: target 60 Hz with 60 FPS stream
+00:00:09 - SDL Info (0): SDL renderer backend: opengl
+00:00:09 - SDL Info (0): SDL renderer backend requires main thread rendering
+00:00:09 - SDL Info (0): Using SDL renderer
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 7(SPS), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 8(PPS), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] Decoding VUI
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] Format yuv444p chosen by get_format().
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] Reinit context to 1280x720, pix_fmt: yuv444p
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] no picture 
+00:00:09 - SDL Info (0): Video decode unit queue overflow
+00:00:09 - SDL Info (0): IDR frame request sent
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 7(SPS), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 8(PPS), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] Decoding VUI
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] no picture 
+00:00:09 - SDL Info (0): Waiting for IDR frame
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 7(SPS), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 8(PPS), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] Decoding VUI
+00:00:09 - SDL Info (0): Test decode successful
+00:00:09 - SDL Info (0): Using H.264 SPS fixup
+00:00:09 - SDL Info (0): Renderer 'SDL' chosen
+00:00:09 - SDL Info (0): FFmpeg-based video decoder chosen
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 7(SPS), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 8(PPS), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] Decoding VUI
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] Format yuvj444p chosen by get_format().
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] Reinit context to 1920x1088, pix_fmt: yuvj444p
+00:00:09 - SDL Info (0): IDR frame request sent
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] no picture 
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] no picture 
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+00:00:09 - FFmpeg: [h264 @ 0x5559c36c8340] nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+00:00:09 - SDL Warn (0): Performing color conversion on CPU due to lack of SDL support for format: yuvj444p
+00:00:09 - FFmpeg: [swscaler @ 0x5559c97f9d40] deprecated pixel format used, make sure you did set range correctly
+[W][03216.170057] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03216.170080] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][03216.171687] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03216.171693] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:10 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][03217.170593] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03217.170607] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][03217.171717] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03217.171722] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:11 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][03218.170136] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03218.170154] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][03218.171060] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03218.171066] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:12 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][03219.169994] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03219.170022] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][03219.171269] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03219.171275] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:13 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][03220.169893] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03220.169908] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][03220.171164] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03220.171172] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:14 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][03221.170453] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03221.170476] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][03221.171674] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][03221.171679] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:15 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+00:00:16 - SDL Info (0): Received signal: 15
+00:00:16 - SDL Info (0): Quit event received
+00:00:16 - SDL Info (0): ENet wait interrupted
+00:00:16 - SDL Info (0): Control stream connection failed: 4
+00:00:16 - SDL Info (0): 
+Global video stats
+------------------
+Incoming frame rate from network: 61.15 FPS
+Decoding frame rate: 60.82 FPS
+Rendering frame rate: 59.49 FPS
+Host processing latency min/max/average: 7.8/18.7/9.1 ms
+Frames dropped by your network connection: 0.00%
+Frames dropped due to network jitter: 1.09%
+Average network latency: 1 ms (variance: 0 ms)
+Average decoding time: 36.15 ms
+Average frame queue delay: 0.10 ms
+Average rendering time (including monitor V-sync latency): 5.87 ms
+00:00:16 - SDL Info (0): Stopping input stream...
+00:00:16 - Qt Warning: Failed to download latest compatibility data: QNetworkReply::HostNotFoundError
+00:00:16 - Qt Warning: Update checking failed with error: QNetworkReply::HostNotFoundError
+00:00:16 - Qt Warning: Failed to download updated gamepad mappings: QNetworkReply::HostNotFoundError
+00:00:16 - SDL Info (0): done
+00:00:16 - SDL Info (0): Stopping audio stream...
+00:00:16 - SDL Info (0): done
+00:00:16 - SDL Info (0): Stopping video stream...
+00:00:16 - Qt Info: Found "gamecontrollerdb.txt" at ":/data/gamecontrollerdb.txt"
+00:00:16 - SDL Info (0): Loaded 475 new gamepad mappings
+00:00:16 - SDL Info (0): done
+00:00:16 - SDL Info (0): Stopping control stream...
+00:00:16 - SDL Info (0): ENet peer acknowledged disconnection
+00:00:16 - SDL Info (0): done
+00:00:16 - SDL Info (0): Cleaning up input stream...
+00:00:16 - SDL Info (0): done
+00:00:16 - SDL Info (0): Cleaning up video stream...
+00:00:16 - SDL Info (0): done
+00:00:16 - SDL Info (0): Cleaning up control stream...
+00:00:16 - SDL Info (0): done
+00:00:16 - SDL Info (0): Cleaning up audio stream...
+00:00:16 - SDL Info (0): done
+00:00:16 - SDL Info (0): Cleaning up platform...
+00:00:16 - SDL Info (0): done
+00:00:16 - Qt Info: Executing request: "https://100.64.0.1:47984/cancel?uniqueid=3a3e9c30eb7b44ba&uuid=8d7f985cfedb4d4eb439254d6846c537"
+00:00:16 - Qt Info: Quit response: "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<root status_code=\"200\"><cancel>1</cancel></root>"

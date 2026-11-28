@@ -1,0 +1,4 @@
+
+New X0tigervnc server 'cursor:2 (ubuntu)' on port 5900 for display :2.
+Use xtigervncviewer -SecurityTypes VncAuth -passwd /tmp/tigervnc.xr84sc/vncpasswd cursor:0 to connect to the VNC server.
+

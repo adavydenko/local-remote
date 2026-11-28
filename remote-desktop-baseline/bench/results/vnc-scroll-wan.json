@@ -1,0 +1,29 @@
+{
+ "run": "vnc-scroll-wan",
+ "scenario": "scroll",
+ "net": "wan",
+ "moonlight_args": "n/a (TigerVNC)",
+ "seconds": 20.02,
+ "host_cpu_pct_core_sunshine": 5.1,
+ "host_cpu_pct_core_tailscaled": 5.2,
+ "rx_kbps_tunnel": 3100,
+ "path": "wan: pong from rd-host (100.64.0.1) via 10.99.0.1:41000 in 33ms",
+ "probe": {
+  "barcode_at": [
+   0,
+   0
+  ],
+  "decode_fail_polls": 0,
+  "duration_s": 20.000032,
+  "fps_barcode": 2.3999961600061437,
+  "freezes_over_500ms": 23,
+  "glass_mean_ms": 582.4166666666666,
+  "glass_p50_ms": 654.0,
+  "glass_p95_ms": 1054.0,
+  "glass_p99_ms": 1085.0,
+  "longest_freeze_ms": 1015.504,
+  "poll_grab_mean_us": 60.49320221398248,
+  "polls": 18609,
+  "updates": 48
+ }
+}

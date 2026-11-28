@@ -1,0 +1,26 @@
+
+TigerVNC Viewer v1.13.1
+Built on: 2024-04-01 08:26
+Copyright (C) 1999-2022 TigerVNC Team and many others (see README.rst)
+See https://www.tigervnc.org for information on TigerVNC.
+
+Wed Nov 25 10:38:54 2026
+ DecodeManager: Detected 4 CPU core(s)
+ DecodeManager: Creating 4 decoder thread(s)
+ CConn:       Connected to host 100.64.0.1 port 5900
+ CConnection: Server supports RFB protocol version 3.8
+ CConnection: Using RFB protocol version 3.8
+ CConnection: Choosing security type VncAuth(2)
+ DesktopWindow: Adjusting window size to avoid accidental full-screen request
+ CConn:       Using pixel format depth 24 (32bpp) little-endian rgb888
+XRequest.131: BadWindow (invalid Window parameter) 0x600005
+ CConnection: Enabling continuous updates
+
+Wed Nov 25 10:39:20 2026
+ CConn:       End of stream
+ DecodeManager:     raw: 1 rects, 0 pixels
+ DecodeManager:          12 B (1:1 ratio)
+ DecodeManager:     Tight: 2.083 krects, 5.43949 Mpixels
+ DecodeManager:            76.7451 KiB (1:277.183 ratio)
+ DecodeManager:   Total: 2.084 krects, 5.43949 Mpixels
+ DecodeManager:          76.7568 KiB (1:277.14 ratio)

@@ -1,0 +1,26 @@
+// Tailnet policy: the only thing a client may reach on a host is Moonlight.
+// Everything not granted is denied (a "grants" section turns on default-deny).
+{
+  "tagOwners": {
+    "tag:rd-host": ["aleksandr@"],
+    "tag:rd-client": ["aleksandr@"],
+    "tag:rd-admin": ["aleksandr@"],
+    // Lab only: an untrusted tailnet node with no grants, used to prove default-deny.
+    "tag:rd-other": ["aleksandr@"],
+  },
+
+  "grants": [
+    // Moonlight -> Sunshine: HTTPS pairing/serverinfo, HTTP, RTSP; video, control, audio.
+    {
+      "src": ["tag:rd-client"],
+      "dst": ["tag:rd-host"],
+      "ip": ["tcp:47984", "tcp:47989", "tcp:48010", "udp:47998-48000"],
+    },
+    // Sunshine web UI (pairing PIN, settings) only from the admin device.
+    {
+      "src": ["tag:rd-admin"],
+      "dst": ["tag:rd-host"],
+      "ip": ["tcp:47990"],
+    },
+  ],
+}

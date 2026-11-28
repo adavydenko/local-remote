@@ -1,0 +1,573 @@
+libEGL warning: DRI3 error: Could not get DRI3 device
+libEGL warning: Ensure your X server supports DRI3 to get accelerated rendering
+00:00:00 - SDL Info (0): Compiled with SDL 2.32.74
+00:00:00 - SDL Info (0): Running with SDL 2.32.74
+00:00:00 - SDL Info (0): SDL3 version: 3.4.18
+00:00:00 - Qt Info: No translation available for "en_US"
+00:00:00 - Qt Info: Loaded unique ID from settings: "3a3e9c30eb7b44ba"
+libEGL warning: DRI3 error: Could not get DRI3 device
+libEGL warning: Ensure your X server supports DRI3 to get accelerated rendering
+00:00:00 - Qt Warning: qrc:/gui/main.qml:13:1: QML ApplicationWindow: ToolTip must be attached to an Item
+00:00:00 - Qt Info: Found "gamecontrollerdb.txt" at ":/data/gamecontrollerdb.txt"
+00:00:00 - SDL Info (0): Loaded 475 new gamepad mappings
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 10.99.0.255:9
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 10.99.0.255:47009
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 10.99.0.255:47998
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 10.99.0.255:47999
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 10.99.0.255:48000
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 10.99.0.255:48002
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 10.99.0.255:48010
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.1:9
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.1:47009
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.1:47998
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.1:47999
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.1:48000
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.1:48002
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.1:48010
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.2:9
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.2:47009
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.2:47998
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.2:47999
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.2:48000
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.2:48002
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 100.64.0.2:48010
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 255.255.255.255:9
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 255.255.255.255:47009
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 255.255.255.255:47998
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 255.255.255.255:47999
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 255.255.255.255:48000
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 255.255.255.255:48002
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via 255.255.255.255:48010
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%eth0:9
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%eth0:47009
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%eth0:47998
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%eth0:47999
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%eth0:48000
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%eth0:48002
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%eth0:48010
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%ts-client:9
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%ts-client:47009
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%ts-client:47998
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%ts-client:47999
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%ts-client:48000
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%ts-client:48002
+00:00:00 - Qt Info: Sent WoL packet to rd-host-lab via ff02::1%ts-client:48010
+00:00:00 - Qt Debug: Current Moonlight version: "6.2.0"
+00:00:00 - Qt Info: "rd-host-lab" is now online at "100.64.0.1:47989"
+00:00:00 - Qt Info: Found "ModeSeven.ttf" at ":/data/ModeSeven.ttf"
+00:00:00 - Qt Warning: QQmlEngine::setContextForObject(): Object already has a QQmlContext
+00:00:00 - SDL Info (0): Qt UI screen is at (0,0)
+00:00:00 - SDL Info (0): SDL found matching display 0
+00:00:00 - Qt Info: Server GPU: ""
+00:00:00 - Qt Info: Server GFE version: "3.23.0.74"
+00:00:00 - SDL Info (0): Video bitrate: 8000 kbps
+00:00:00 - SDL Info (0): Audio channel count: 2
+00:00:00 - SDL Info (0): Audio channel mask: 3
+[W][01424.324983] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01424.324988] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01424.328237] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01424.328247] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:00 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+00:00:00 - Qt Info: Found "gamecontrollerdb.txt" at ":/data/gamecontrollerdb.txt"
+00:00:00 - SDL Info (0): Loaded 475 new gamepad mappings
+00:00:00 - SDL Info (0): V-sync disabled
+00:00:00 - SDL Warn (0): Vulkan device 'llvmpipe (LLVM 20.1.2, 256 bits)' is a (probably slow) software renderer. Set PLVK_ALLOW_SOFTWARE=1 to allow using this device.
+00:00:00 - SDL Error (0): No suitable Vulkan devices found!
+00:00:00 - SDL Info (0): Using SDL renderer
+00:00:00 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 7(SPS), nal_ref_idc: 3
+00:00:00 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 8(PPS), nal_ref_idc: 3
+00:00:00 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:00 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:00 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:00 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:00 - FFmpeg: [h264 @ 0x55c945cb6d80] Decoding VUI
+00:00:00 - FFmpeg: [h264 @ 0x55c945cb6d80] Format yuv420p chosen by get_format().
+00:00:00 - FFmpeg: [h264 @ 0x55c945cb6d80] Reinit context to 1280x720, pix_fmt: yuv420p
+00:00:00 - SDL Info (0): FFmpeg-based video decoder chosen
+00:00:00 - SDL Info (0): Encoder configured for 4 slices per frame
+00:00:00 - Qt Warning: Your selection to enable remote desktop mouse mode may cause problems in games.
+00:00:00 - Qt Warning: Your settings selection to force software decoding may cause poor streaming performance.
+00:00:00 - Qt Warning: Failed to open audio device. Audio will be unavailable during this session.
+00:00:03 - Qt Info: Found "gamecontrollerdb.txt" at ":/data/gamecontrollerdb.txt"
+00:00:03 - SDL Info (0): Loaded 475 new gamepad mappings
+00:00:03 - Qt Info: Executing request: "https://100.64.0.1:47984/resume?uniqueid=3a3e9c30eb7b44ba&uuid=b62f32cfcd94472da1e70df0b4bf0284&appid=881448767&mode=1920x1080x60&additionalStates=1&sops=1&rikey=REDACTED&rikeyid=REDACTED&localAudioPlayMode=1&surroundAudioInfo=196610&remoteControllersBitmap=0&gcmap=0&gcpersist=0&corever=1"
+00:00:03 - Qt Info: Launch response: "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<root status_code=\"200\"><sessionUrl0>rtspenc://100.64.0.1:48010</sessionUrl0><resume>1</resume></root>"
+00:00:04 - Qt Info: Found matching interface: "ts-client" "" QFlags<QNetworkInterface::InterfaceFlag>(IsUp|IsRunning|IsPointToPoint|CanMulticast)
+00:00:04 - Qt Info: Interface Type: QNetworkInterface::Virtual
+00:00:04 - Qt Info: Interface MTU: 1280
+00:00:04 - SDL Info (0): RTSP port: 48010
+00:00:04 - SDL Info (0): Initializing platform...
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Resolving host name...
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Initializing audio stream...
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Starting RTSP handshake...
+00:00:04 - SDL Info (0): Reference frame invalidation is not supported by this host
+00:00:04 - SDL Info (0): Audio port: 48000
+00:00:04 - SDL Info (0): Video port: 47998
+00:00:04 - SDL Info (0): Control port: 47999
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Initializing control stream...
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Initializing video stream...
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Initializing input stream...
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Starting control stream...
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Starting video stream...
+00:00:04 - SDL Info (0): Video stream is 1920x1080x60 (format 0x1)
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Starting audio stream...
+[W][01427.890555] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01427.890560] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01427.891892] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01427.891903] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:04 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Starting input stream...
+00:00:04 - SDL Info (0): done
+00:00:04 - SDL Info (0): Received first video packet after 0 ms
+00:00:04 - SDL Info (0): Qt UI screen is at (0,0)
+00:00:04 - SDL Info (0): SDL found matching display 0
+00:00:04 - SDL Info (0): Found display mode with desktop resolution: 1920x1080x60
+00:00:04 - SDL Info (0): Video decode unit queue overflow
+00:00:04 - SDL Info (0): IDR frame request sent
+00:00:04 - SDL Info (0): Waiting for IDR frame
+00:00:04 - SDL Info (0): Video decode unit queue overflow
+00:00:04 - SDL Info (0): IDR frame request sent
+00:00:04 - SDL Info (0): Waiting for IDR frame
+00:00:04 - SDL Info (0): Video decode unit queue overflow
+00:00:04 - SDL Info (0): IDR frame request sent
+00:00:04 - SDL Info (0): Waiting for IDR frame
+00:00:05 - SDL Info (0): Video decode unit queue overflow
+00:00:05 - SDL Info (0): IDR frame request sent
+00:00:05 - SDL Info (0): Waiting for IDR frame
+00:00:05 - SDL Info (0): Video decode unit queue overflow
+00:00:05 - SDL Info (0): IDR frame request sent
+00:00:05 - SDL Info (0): Waiting for IDR frame
+00:00:05 - SDL Info (0): Video decode unit queue overflow
+00:00:05 - SDL Info (0): IDR frame request sent
+00:00:05 - SDL Info (0): Waiting for IDR frame
+00:00:05 - SDL Info (0): Video decode unit queue overflow
+00:00:05 - SDL Info (0): IDR frame request sent
+00:00:05 - SDL Info (0): Waiting for IDR frame
+00:00:06 - SDL Info (0): Video decode unit queue overflow
+00:00:06 - SDL Info (0): IDR frame request sent
+00:00:06 - SDL Info (0): Waiting for IDR frame
+00:00:06 - SDL Info (0): Received first audio packet after 2100 ms
+00:00:06 - SDL Info (0): Initial audio resync period: 500 milliseconds
+00:00:06 - SDL Info (0): Video decode unit queue overflow
+00:00:06 - SDL Info (0): IDR frame request sent
+00:00:06 - SDL Info (0): Waiting for IDR frame
+00:00:06 - SDL Info (0): Video decode unit queue overflow
+00:00:06 - SDL Info (0): IDR frame request sent
+00:00:06 - SDL Info (0): Waiting for IDR frame
+00:00:06 - SDL Warn (0): Unable to set audio thread to high priority: setpriority() failed
+00:00:06 - SDL Info (0): Video decode unit queue overflow
+00:00:06 - SDL Info (0): IDR frame request sent
+00:00:06 - SDL Info (0): Waiting for IDR frame
+00:00:07 - SDL Info (0): Video decode unit queue overflow
+00:00:07 - SDL Info (0): IDR frame request sent
+00:00:07 - SDL Info (0): Waiting for IDR frame
+00:00:07 - SDL Info (0): Video decode unit queue overflow
+00:00:07 - SDL Info (0): IDR frame request sent
+00:00:07 - SDL Info (0): Waiting for IDR frame
+00:00:07 - SDL Info (0): Video decode unit queue overflow
+00:00:07 - SDL Info (0): IDR frame request sent
+00:00:07 - SDL Info (0): Waiting for IDR frame
+[W][01431.637610] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01431.637617] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01431.638461] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01431.638466] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:07 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+00:00:08 - SDL Info (0): Video decode unit queue overflow
+00:00:08 - SDL Info (0): IDR frame request sent
+00:00:08 - SDL Info (0): Waiting for IDR frame
+00:00:08 - SDL Info (0): Video decode unit queue overflow
+00:00:08 - SDL Info (0): IDR frame request sent
+00:00:08 - SDL Info (0): Waiting for IDR frame
+00:00:08 - SDL Info (0): Video decode unit queue overflow
+00:00:08 - SDL Info (0): IDR frame request sent
+00:00:08 - SDL Info (0): Waiting for IDR frame
+[W][01432.637188] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01432.637204] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01432.638054] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01432.638059] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:08 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+00:00:08 - SDL Info (0): Video decode unit queue overflow
+00:00:08 - SDL Info (0): IDR frame request sent
+00:00:08 - SDL Info (0): Waiting for IDR frame
+00:00:09 - SDL Info (0): Video decode unit queue overflow
+00:00:09 - SDL Info (0): IDR frame request sent
+00:00:09 - SDL Error (5): Time out elapsed after mode switch on display 1 with no window becoming fullscreen; reverting
+00:00:09 - SDL Info (0): Waiting for IDR frame
+00:00:09 - SDL Info (0): Recreating renderer for window event: 1 (0 0)
+00:00:09 - SDL Info (0): V-sync disabled
+00:00:09 - SDL Warn (0): Vulkan device 'llvmpipe (LLVM 20.1.2, 256 bits)' is a (probably slow) software renderer. Set PLVK_ALLOW_SOFTWARE=1 to allow using this device.
+00:00:09 - SDL Error (0): No suitable Vulkan devices found!
+libEGL warning: DRI3 error: Could not get DRI3 device
+libEGL warning: Ensure your X server supports DRI3 to get accelerated rendering
+00:00:09 - SDL Info (0): Frame pacing disabled: target 60 Hz with 60 FPS stream
+00:00:09 - SDL Info (0): SDL renderer backend: opengl
+00:00:09 - SDL Info (0): SDL renderer backend requires main thread rendering
+00:00:09 - SDL Info (0): Using SDL renderer
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 7(SPS), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 8(PPS), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] Decoding VUI
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] Format yuv420p chosen by get_format().
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] Reinit context to 1280x720, pix_fmt: yuv420p
+00:00:09 - SDL Info (0): Test decode successful
+00:00:09 - SDL Info (0): Using H.264 SPS fixup
+00:00:09 - SDL Info (0): Renderer 'SDL' chosen
+00:00:09 - SDL Info (0): FFmpeg-based video decoder chosen
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 7(SPS), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 8(PPS), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] nal_unit_type: 5(IDR), nal_ref_idc: 3
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] Decoding VUI
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] Format yuvj420p chosen by get_format().
+00:00:09 - FFmpeg: [h264 @ 0x55c945cb6d80] Reinit context to 1920x1088, pix_fmt: yuvj420p
+00:00:09 - SDL Info (0): IDR frame request sent
+[W][01433.639541] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01433.639590] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01433.641451] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01433.641461] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:09 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01434.637902] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01434.637926] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01434.639740] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01434.639746] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:10 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01435.641833] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01435.641855] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01435.643048] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01435.643054] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:11 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01436.637788] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01436.637803] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01436.639489] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01436.639496] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:12 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01437.637556] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01437.637573] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01437.641137] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01437.641150] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:13 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01438.638002] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01438.638023] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01438.641106] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01438.641118] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:14 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01439.642069] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01439.642085] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01439.643288] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01439.643295] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:15 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01440.637425] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01440.637440] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01440.638951] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01440.638957] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:16 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01441.639342] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01441.639357] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01441.640511] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01441.640522] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:17 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01442.638816] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01442.638837] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01442.639915] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01442.639925] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:18 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01443.641903] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01443.641922] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01443.643128] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01443.643134] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:19 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01444.639426] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01444.639448] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01444.640584] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01444.640594] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:20 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01445.640485] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01445.640500] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01445.641745] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01445.641753] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:21 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01446.640830] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01446.640853] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01446.641941] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01446.641947] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:22 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01447.641364] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01447.641383] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01447.642803] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01447.642809] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:23 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01448.639029] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01448.639043] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01448.640269] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01448.640280] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:24 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01449.637634] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01449.637649] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01449.638657] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01449.638663] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:25 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01450.637398] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01450.637411] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01450.638501] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01450.638508] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:26 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01451.639953] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01451.639981] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01451.641159] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01451.641165] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:27 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01452.637562] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01452.637586] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01452.642540] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01452.642552] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:28 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01453.640529] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01453.640546] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01453.641607] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01453.641613] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:29 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01454.640628] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01454.640644] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01454.641545] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01454.641551] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:30 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+[W][01455.637065] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01455.637087] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+[W][01455.638194] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01455.638201] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+00:00:31 - SDL Error (0): Failed to open audio device: ALSA: Couldn't open audio device: No such file or directory
+00:00:32 - SDL Info (0): Received signal: 15
+00:00:32 - SDL Info (0): Quit event received
+00:00:32 - SDL Info (0): Received signal: 15
+00:00:32 - SDL Info (0): Exiting immediately on second signal

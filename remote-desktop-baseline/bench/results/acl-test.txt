@@ -1,0 +1,16 @@
+PASS client -> host tcp/47984 (pairing HTTPS)     expect open   got open
+PASS client -> host tcp/47989 (serverinfo)        expect open   got open
+PASS client -> host tcp/48010 (RTSP)              expect open   got open
+PASS client -> host udp/47998 (video)             expect open   got open
+PASS client -> host udp/48000 (audio)             expect open   got open
+PASS client -> host tcp/47990 (web UI)            expect closed got closed
+PASS client -> host tcp/8000 (other service)      expect closed got closed
+PASS client -> host udp/5353 (other service)      expect closed got closed
+PASS other  -> host tcp/47984                     expect closed got closed
+PASS other  -> host tcp/47989                     expect closed got closed
+PASS other  -> host tcp/48010                     expect closed got closed
+PASS other  -> host udp/47998                     expect closed got closed
+PASS other  -> host tcp/47990 (web UI)            expect closed got closed
+PASS LAN 10.99.0.3 -> host 10.99.0.2 tcp/47989    expect closed got closed
+PASS LAN 10.99.0.3 -> host 10.99.0.2 tcp/47990    expect closed got closed
+acl-test: 15 passed, 0 failed

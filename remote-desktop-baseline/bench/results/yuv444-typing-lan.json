@@ -1,0 +1,31 @@
+{
+ "run": "yuv444-typing-lan",
+ "scenario": "typing",
+ "net": "lan",
+ "moonlight_args": "--bitrate 8000 --yuv444",
+ "seconds": 20.04,
+ "host_cpu_pct_core_sunshine": 100.7,
+ "host_cpu_pct_core_tailscaled": 3.1,
+ "client_cpu_pct_core_moonlight": 92.1,
+ "rx_kbps_tunnel": 1772,
+ "rx_kbps_wire": 2083,
+ "path": "lan: pong from rd-host (100.64.0.1) via 10.99.0.2:41641 in 0s",
+ "probe": {
+  "barcode_at": [
+   0,
+   0
+  ],
+  "decode_fail_polls": 0,
+  "duration_s": 20.000717,
+  "fps_barcode": 47.098311525531805,
+  "freezes_over_500ms": 0,
+  "glass_mean_ms": 60.81210191082803,
+  "glass_p50_ms": 61.0,
+  "glass_p95_ms": 68.0,
+  "glass_p99_ms": 71.0,
+  "longest_freeze_ms": 41.549,
+  "poll_grab_mean_us": 273.13192833204437,
+  "polls": 15516,
+  "updates": 942
+ }
+}

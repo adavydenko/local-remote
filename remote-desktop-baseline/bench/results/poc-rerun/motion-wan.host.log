@@ -1,0 +1,6 @@
+host fingerprint: bbbf40b65c3bbdddda5e7d266ecb4fedeb035fa7a317c853f6c859ad395e7ae3
+listening on 0.0.0.0:4433
+connection from 127.0.0.1:46751
+session with rdpoc-client: streaming 1920x1080 @ up to 60 fps
+input events: 1245, client-send -> injected p50 16.28 ms, p95 19.10 ms
+session ended: connection lost: closed by peer: bye (code 0)

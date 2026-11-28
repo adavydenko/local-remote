@@ -1,0 +1,70 @@
+# Headscale v0.29.7 config used in the single-VM lab (lab/up.sh).
+# Same shape as deploy/headscale/config/config.yaml; only addresses differ:
+# the lab "internet" is the bridge rdb-br0 (10.99.0.0/24) and TLS uses a local CA.
+server_url: https://headscale.lab:8443
+listen_addr: 10.99.0.1:8443
+metrics_listen_addr: 127.0.0.1:9090
+grpc_listen_addr: 127.0.0.1:50443
+grpc_allow_insecure: false
+
+noise:
+  private_key_path: /var/lib/rdb-headscale/noise_private.key
+
+prefixes:
+  v4: 100.64.0.0/10
+  v6: fd7a:115c:a1e0::/48
+  allocation: sequential
+
+derp:
+  server:
+    # Embedded DERP relay + STUN; the only relay this tailnet knows about.
+    enabled: true
+    region_id: 999
+    region_code: "lab"
+    region_name: "Lab embedded DERP"
+    verify_clients: true
+    stun_listen_addr: "10.99.0.1:3478"
+    private_key_path: /var/lib/rdb-headscale/derp_server_private.key
+    automatically_add_embedded_derp_region: true
+    ipv4: 10.99.0.1
+  # No Tailscale-operated relays: traffic is either direct or via our own DERP.
+  urls: []
+  paths: []
+  auto_update_enabled: false
+
+disable_check_updates: true
+
+node:
+  expiry: 0
+
+database:
+  type: sqlite
+  sqlite:
+    path: /var/lib/rdb-headscale/db.sqlite
+    write_ahead_log: true
+
+tls_cert_path: /var/lib/rdb-headscale/tls/headscale.lab.crt
+tls_key_path: /var/lib/rdb-headscale/tls/headscale.lab.key
+
+log:
+  level: info
+  format: text
+
+policy:
+  mode: file
+  path: /var/lib/rdb-headscale/policy.hujson
+
+dns:
+  magic_dns: true
+  base_domain: rd.lab
+  override_local_dns: false
+  nameservers:
+    global: []
+
+unix_socket: /var/run/rdb-headscale/headscale.sock
+unix_socket_permission: "0770"
+
+logtail:
+  enabled: false
+taildrop:
+  enabled: false
