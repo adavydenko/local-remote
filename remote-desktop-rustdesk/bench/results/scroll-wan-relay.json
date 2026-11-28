@@ -1,0 +1,40 @@
+{
+ "run": "scroll-wan-relay",
+ "scenario": "scroll",
+ "net": "wan-relay",
+ "path": "wan-relay",
+ "conn": "relay",
+ "codec": "vp8",
+ "seconds": 16.07,
+ "host_cpu": 18.5,
+ "client_cpu": 109.4,
+ "host_cpu_pct_core_rustdesk": 18.5,
+ "client_cpu_pct_core_rustdesk": 109.4,
+ "rx_kbps": 3078,
+ "rx_kbps_wire": 3078,
+ "glass_p50": 96.0,
+ "glass_p95": 127.0,
+ "fps_barcode": 10.437072732335022,
+ "longest_freeze_ms": 183.98,
+ "freezes_over_500ms": 0,
+ "path_detail": "wan-relay: netem_tcp 127.0.0.1:41117 in front of hbbr :21117 (chunk-loss)\nviewer started (relay) pid=308829 id=316211590",
+ "probe": {
+  "barcode_at": [
+   0,
+   27
+  ],
+  "decode_fail_polls": 0,
+  "duration_s": 16.000655,
+  "fps_barcode": 10.437072732335022,
+  "freezes_over_500ms": 0,
+  "glass_mean_ms": 97.11976047904191,
+  "glass_p50_ms": 96.0,
+  "glass_p95_ms": 127.0,
+  "glass_p99_ms": 134.0,
+  "longest_freeze_ms": 183.98,
+  "poll_grab_mean_us": 245.45779559118236,
+  "polls": 12475,
+  "updates": 167
+ },
+ "netem_last": []
+}

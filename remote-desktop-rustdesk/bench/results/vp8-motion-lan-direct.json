@@ -1,0 +1,40 @@
+{
+ "run": "vp8-motion-lan-direct",
+ "scenario": "motion",
+ "net": "lan",
+ "path": "lan-direct",
+ "conn": "direct",
+ "codec": "vp8",
+ "seconds": 16.04,
+ "host_cpu": 30.1,
+ "client_cpu": 225.8,
+ "host_cpu_pct_core_rustdesk": 30.1,
+ "client_cpu_pct_core_rustdesk": 225.8,
+ "rx_kbps": 3306,
+ "rx_kbps_wire": 3306,
+ "glass_p50": 87.0,
+ "glass_p95": 107.0,
+ "fps_barcode": 25.624143192711994,
+ "longest_freeze_ms": 73.08,
+ "freezes_over_500ms": 0,
+ "path_detail": "lan: no impairment (direct TCP hole-punch or hbbr :21117 as selected by connect.sh)\nviewer started (direct) pid=349606 id=316211590",
+ "probe": {
+  "barcode_at": [
+   0,
+   27
+  ],
+  "decode_fail_polls": 0,
+  "duration_s": 16.000535,
+  "fps_barcode": 25.624143192711994,
+  "freezes_over_500ms": 0,
+  "glass_mean_ms": 86.50243902439024,
+  "glass_p50_ms": 87.0,
+  "glass_p95_ms": 107.0,
+  "glass_p99_ms": 115.0,
+  "longest_freeze_ms": 73.08,
+  "poll_grab_mean_us": 390.07736823361824,
+  "polls": 11232,
+  "updates": 410
+ },
+ "netem_last": []
+}

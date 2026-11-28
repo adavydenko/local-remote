@@ -1,0 +1,18 @@
+{
+  "barcode_at": [
+    0,
+    27
+  ],
+  "decode_fail_polls": 0,
+  "duration_s": 3.000632,
+  "fps_barcode": 19.32926130228565,
+  "freezes_over_500ms": 0,
+  "glass_mean_ms": 125.93103448275862,
+  "glass_p50_ms": 127.0,
+  "glass_p95_ms": 152.0,
+  "glass_p99_ms": 159.0,
+  "longest_freeze_ms": 101.975,
+  "poll_grab_mean_us": 413.4643026004728,
+  "polls": 2115,
+  "updates": 58
+}

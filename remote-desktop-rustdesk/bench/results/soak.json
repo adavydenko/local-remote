@@ -1,0 +1,11 @@
+{
+ "run": "soak",
+ "mode": "direct",
+ "minutes": 10,
+ "samples": 46,
+ "disconnect_count": 0,
+ "reconnect_attempts": 0,
+ "freezes_detected": 0,
+ "poll_interval_s": 10,
+ "events_log": "bench/results/soak.events.log"
+}

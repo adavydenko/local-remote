@@ -1,0 +1,2 @@
+wan-direct: REDIRECT all tcp->10.99.0.2 via 127.0.0.1:41999 (SO_ORIGINAL_DST + SO_MARK-before-connect, chunk-loss 15ms/1%/10mbit)
+viewer started (direct) pid=482110 id=316211590
