@@ -1,0 +1,5 @@
+[18:47:14:102] [939961:939972] [ERROR][com.freerdp.core.transport] - BIO_read returned a system error 11: Resource temporarily unavailable
+[18:47:14:102] [939961:939972] [ERROR][com.freerdp.core] - transport_read_layer:freerdp_set_last_error_ex ERRCONNECT_CONNECT_TRANSPORT_FAILED [0x0002000D]
+[18:47:14:104] [939961:939972] [ERROR][com.freerdp.core.transport] - BIO_should_retry returned a system error 32: Broken pipe
+[18:47:14:104] [939961:939972] [ERROR][com.freerdp.core] - transport_write:freerdp_set_last_error_ex ERRCONNECT_CONNECT_TRANSPORT_FAILED [0x0002000D]
+[18:47:14:104] [939961:939972] [ERROR][com.freerdp.core] - freerdp_post_connect failed

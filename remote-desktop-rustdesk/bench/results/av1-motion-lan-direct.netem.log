@@ -1,0 +1,1 @@
+netem_tcp: 127.0.0.1:41117 -> 127.0.0.1:21117 | original_dst=false | delay 15 ms each way, chunk-loss 1%, rate 10 Mbit/s, queue 50 ms

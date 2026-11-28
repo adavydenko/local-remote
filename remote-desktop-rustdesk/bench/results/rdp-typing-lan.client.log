@@ -1,0 +1,5 @@
+[18:43:35:098] [725276:725360] [ERROR][com.freerdp.core.transport] - BIO_should_retry returned a system error 32: Broken pipe
+[18:43:35:098] [725276:725360] [ERROR][com.freerdp.core] - transport_write:freerdp_set_last_error_ex ERRCONNECT_CONNECT_TRANSPORT_FAILED [0x0002000D]
+[18:43:35:101] [725276:725360] [ERROR][com.freerdp.core.transport] - BIO_should_retry returned a system error 32: Broken pipe
+[18:43:35:101] [725276:725360] [ERROR][com.freerdp.core] - transport_write:freerdp_set_last_error_ex ERRCONNECT_CONNECT_TRANSPORT_FAILED [0x0002000D]
+[18:43:35:101] [725276:725360] [ERROR][com.freerdp.core] - freerdp_post_connect failed

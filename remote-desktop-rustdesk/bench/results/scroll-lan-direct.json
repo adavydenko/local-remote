@@ -1,0 +1,39 @@
+{
+ "run": "scroll-lan-direct",
+ "scenario": "scroll",
+ "net": "lan",
+ "path": "lan-direct",
+ "conn": "direct",
+ "codec": "vp8",
+ "seconds": 16.09,
+ "host_cpu": 18.0,
+ "client_cpu": 121.8,
+ "host_cpu_pct_core_rustdesk": 18.0,
+ "client_cpu_pct_core_rustdesk": 121.8,
+ "rx_kbps": 3813,
+ "rx_kbps_wire": 3813,
+ "glass_p50": 83.0,
+ "glass_p95": 117.0,
+ "fps_barcode": 12.436829965785591,
+ "longest_freeze_ms": 153.667,
+ "freezes_over_500ms": 0,
+ "path_detail": "lan: no impairment (direct TCP hole-punch or hbbr :21117 as selected by connect.sh)\nviewer started (direct) pid=102388 id=316211590",
+ "probe": {
+  "barcode_at": [
+   0,
+   27
+  ],
+  "decode_fail_polls": 0,
+  "duration_s": 16.000862,
+  "fps_barcode": 12.436829965785591,
+  "freezes_over_500ms": 0,
+  "glass_mean_ms": 85.63316582914572,
+  "glass_p50_ms": 83.0,
+  "glass_p95_ms": 117.0,
+  "glass_p99_ms": 139.0,
+  "longest_freeze_ms": 153.667,
+  "poll_grab_mean_us": 248.91630270785356,
+  "polls": 12593,
+  "updates": 199
+ }
+}

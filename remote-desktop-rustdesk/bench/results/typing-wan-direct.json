@@ -1,0 +1,45 @@
+{
+ "run": "typing-wan-direct",
+ "scenario": "typing",
+ "net": "wan-direct",
+ "path": "wan-direct",
+ "conn": "direct",
+ "codec": "vp8",
+ "seconds": 16.02,
+ "host_cpu": 19.7,
+ "client_cpu": 164.4,
+ "host_cpu_pct_core_rustdesk": 19.7,
+ "client_cpu_pct_core_rustdesk": 164.4,
+ "rx_kbps": 63,
+ "rx_kbps_wire": 63,
+ "glass_p50": 96.0,
+ "glass_p95": 119.0,
+ "fps_barcode": 15.68744607440412,
+ "longest_freeze_ms": 1329.0,
+ "freezes_over_500ms": 4,
+ "path_detail": "wan-direct: REDIRECT all tcp->10.99.0.2 via 127.0.0.1:41999 (SO_ORIGINAL_DST + SO_MARK-before-connect, chunk-loss 15ms/1%/10mbit)\nviewer started (direct) pid=161450 id=316211590",
+ "probe": {
+  "barcode_at": [
+   0,
+   26
+  ],
+  "decode_fail_polls": 0,
+  "duration_s": 16.000055,
+  "fps_barcode": 15.68744607440412,
+  "freezes_over_500ms": 4,
+  "glass_mean_ms": 96.86454183266932,
+  "glass_p50_ms": 96.0,
+  "glass_p95_ms": 119.0,
+  "glass_p99_ms": 139.0,
+  "longest_freeze_ms": 1329.0,
+  "poll_grab_mean_us": 265.1161491179053,
+  "polls": 12527,
+  "updates": 251
+ },
+ "netem_last": [
+  "[c->u] sent 6 lost 0 queue-dropped 0",
+  "[u->c] sent 62 lost 1 queue-dropped 0",
+  "[c->u] sent 6 lost 0 queue-dropped 0",
+  "[u->c] sent 62 lost 1 queue-dropped 0"
+ ]
+}

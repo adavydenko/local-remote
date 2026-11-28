@@ -1,0 +1,8 @@
+# Rust build artifacts (rebuild with: cd tools && cargo +stable build --release)
+tools/target/
+*.o
+*.a
+
+# Lab runtime (passwords, keys, pids live under /tmp/rdk-lab/)
+*.pem
+*.key

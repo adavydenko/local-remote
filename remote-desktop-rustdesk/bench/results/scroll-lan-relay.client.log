@@ -1,0 +1,81 @@
+Try setting transparent
+flutter: launch args: [--connect, 316211590, --password, BenchPass-RustDesk-32chars!!]
+flutter: initializing FFI main
+flutter: Failed to get documents directory: MissingPlatformDirectoryException(Unable to get application documents directory)
+flutter: _appType:main,info1-id:dd8ee1b8e2c7430980d58c6dfbad2219,info2-name:Ubuntu,dir:
+flutter: _globalFFI init
+flutter: registerEventHandler callback_query_onlines address book peer
+flutter: registerEventHandler load_address_book_peers address book peer
+flutter: registerEventHandler callback_query_onlines group peer
+flutter: registerEventHandler load_group_peers group peer
+flutter: registerEventHandler callback_query_onlines recent peer
+flutter: registerEventHandler load_recent_peers recent peer
+flutter: registerEventHandler callback_query_onlines fav peer
+flutter: registerEventHandler load_fav_peers fav peer
+flutter: registerEventHandler callback_query_onlines discovered peer
+flutter: registerEventHandler load_lan_peers discovered peer
+flutter: _globalFFI init end
+flutter: registerEventHandler check_software_update_finish check_software_update_finish
+flutter: registerEventHandler callback_query_onlines AllPeersLoader
+flutter: No window position saved, trying to center the window.
+flutter: handled by uni links: false
+flutter: [MultiWindowHandler] active window changed: {1}
+flutter: launch args: [multi_window, 1, {"type":1,"id":"316211590","password":"BenchPass-RustDesk-32chars!!","forceRelay":null}]
+flutter: initializing FFI remote
+flutter: Failed to get documents directory: MissingPlatformDirectoryException(Unable to get application documents directory)
+flutter: _appType:remote,info1-id:dd8ee1b8e2c7430980d58c6dfbad2219,info2-name:Ubuntu,dir:
+flutter: _globalFFI init
+flutter: registerEventHandler callback_query_onlines address book peer
+flutter: registerEventHandler load_address_book_peers address book peer
+flutter: registerEventHandler callback_query_onlines group peer
+flutter: registerEventHandler load_group_peers group peer
+flutter: registerEventHandler callback_query_onlines recent peer
+flutter: registerEventHandler load_recent_peers recent peer
+flutter: registerEventHandler callback_query_onlines fav peer
+flutter: registerEventHandler load_fav_peers fav peer
+flutter: registerEventHandler callback_query_onlines discovered peer
+flutter: registerEventHandler load_lan_peers discovered peer
+flutter: _globalFFI init end
+flutter: registerEventHandler theme theme
+flutter: registerEventHandler language language
+flutter: registerEventHandler callback_query_onlines address book peer
+flutter: registerEventHandler load_address_book_peers address book peer
+flutter: registerEventHandler callback_query_onlines group peer
+flutter: registerEventHandler load_group_peers group peer
+flutter: registerEventHandler callback_query_onlines recent peer
+flutter: registerEventHandler load_recent_peers recent peer
+flutter: registerEventHandler callback_query_onlines fav peer
+flutter: registerEventHandler load_fav_peers fav peer
+flutter: registerEventHandler callback_query_onlines discovered peer
+flutter: registerEventHandler load_lan_peers discovered peer
+flutter: CustomTouchGestureRecognizer init
+flutter: onFocusChange(window active:true) true
+[ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: SocketException: Connection failed (OS Error: No such file or directory, errno = 2), address = /run/user/0/bus, port = 0
+#0      _NativeSocket.startConnect (dart:io-patch/socket_patch.dart:721)
+#1      _NativeSocket.connect (dart:io-patch/socket_patch.dart:984)
+#2      _RawSocket.connect (dart:io-patch/socket_patch.dart:1908)
+#3      RawSocket.connect (dart:io-patch/socket_patch.dart:21)
+#4      DBusClient._openSocket (package:dbus/src/dbus_client.dart:784)
+#5      DBusClient._connect (package:dbus/src/dbus_client.dart:804)
+#6      DBusClient.callMethod (package:dbus/src/dbus_client.dart:624)
+#7      DBusRemoteObject.callMethod (package:dbus/src/dbus_remote_object.dart:188)
+#8      WakelockPlusLinuxPlugin.toggle (package:wakelock_plus/src/wakelock_plus_linux_plugin.dart:41)
+<asynchronous suspension>
+
+flutter: restore lpos: 1920.0/1080.0, offset:0.0/0.0, isMaximized: false, isFullscreen: false
+flutter: restore lpos: 1920.0/1080.0, offset:0.0/0.0, isMaximized: false, isFullscreen: false
+flutter: create pixelbuffer texture: peerId: 316211590 display:0, textureId:429711488, texturePtr:429711488
+flutter: updatePermission: {audio: false}
+flutter: onFocusChange(window active:true) false
+flutter: CustomTouchGestureRecognizer init
+flutter: onFocusChange(window active:true) true
+flutter: onFocusChange(window active:true) false
+flutter: EventToUI_Texture display:0, gpuTexture:false
+flutter: setTextureType: display=0, isGpuTexture=false
+flutter: CustomTouchGestureRecognizer init
+flutter: CustomTouchGestureRecognizer init
+flutter: onFocusChange(window active:true) true
+flutter: Register custom cursor with key 1_316211590_8961248737944781_320000000_320000000_32_32 (6.0,5.0)
+flutter: isMaximized false
+flutter: Saving frame: 1: 1920.0/1080.0, offset:0.0/0.0, isMaximized:false, isFullscreen:false
+flutter: [Remote Page] call get_remote_list with args null from window 1

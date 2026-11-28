@@ -1,0 +1,37 @@
+{
+ "run": "rdp-typing-lan",
+ "scenario": "typing",
+ "net": "lan",
+ "path": "rdp-lan",
+ "codec": "rdp-gfx",
+ "seconds": 16.03,
+ "host_cpu": 0.0,
+ "client_cpu": 0.0,
+ "rx_kbps": 1033,
+ "rx_kbps_wire": 1033,
+ "glass_p50": 106.0,
+ "glass_p95": 143.0,
+ "fps_barcode": 20.24629998867707,
+ "longest_freeze_ms": 99.154,
+ "freezes_over_500ms": 0,
+ "path_detail": "lan: direct TCP 10.99.0.2:3389",
+ "rdp_client": "/bpp:24 /network:lan /gfx",
+ "probe": {
+  "barcode_at": [
+   0,
+   27
+  ],
+  "decode_fail_polls": 0,
+  "duration_s": 16.002924,
+  "fps_barcode": 20.24629998867707,
+  "freezes_over_500ms": 0,
+  "glass_mean_ms": 107.76851851851852,
+  "glass_p50_ms": 106.0,
+  "glass_p95_ms": 143.0,
+  "glass_p99_ms": 161.0,
+  "longest_freeze_ms": 99.154,
+  "poll_grab_mean_us": 506.45348068385755,
+  "polls": 10587,
+  "updates": 324
+ }
+}

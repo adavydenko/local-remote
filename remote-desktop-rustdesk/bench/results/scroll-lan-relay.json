@@ -1,0 +1,45 @@
+{
+ "run": "scroll-lan-relay",
+ "scenario": "scroll",
+ "net": "lan",
+ "path": "lan-relay",
+ "conn": "relay",
+ "codec": "vp8",
+ "seconds": 16.06,
+ "host_cpu": 19.5,
+ "client_cpu": 103.0,
+ "host_cpu_pct_core_rustdesk": 19.5,
+ "client_cpu_pct_core_rustdesk": 103.0,
+ "rx_kbps": 3175,
+ "rx_kbps_wire": 3175,
+ "glass_p50": 100.0,
+ "glass_p95": 145.0,
+ "fps_barcode": 9.687409180538932,
+ "longest_freeze_ms": 185.163,
+ "freezes_over_500ms": 0,
+ "path_detail": "lan: no impairment (direct TCP hole-punch or hbbr :21117 as selected by connect.sh)\nviewer started (relay) pid=256591 id=316211590",
+ "probe": {
+  "barcode_at": [
+   0,
+   27
+  ],
+  "decode_fail_polls": 0,
+  "duration_s": 16.00015,
+  "fps_barcode": 9.687409180538932,
+  "freezes_over_500ms": 0,
+  "glass_mean_ms": 103.98709677419355,
+  "glass_p50_ms": 100.0,
+  "glass_p95_ms": 145.0,
+  "glass_p99_ms": 176.0,
+  "longest_freeze_ms": 185.163,
+  "poll_grab_mean_us": 267.82873776987145,
+  "polls": 12367,
+  "updates": 155
+ },
+ "netem_last": [
+  "[c->u] sent 5 lost 0 queue-dropped 0",
+  "[u->c] sent 63 lost 1 queue-dropped 0",
+  "[c->u] sent 5 lost 0 queue-dropped 0",
+  "[u->c] sent 62 lost 1 queue-dropped 0"
+ ]
+}

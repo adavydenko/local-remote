@@ -1,0 +1,17 @@
+{
+ "run": "scroll-wan-direct",
+ "scenario": "scroll",
+ "net": "wan-direct",
+ "path": "wan-direct",
+ "conn": "direct",
+ "codec": "vp8",
+ "seconds": null,
+ "host_cpu": null,
+ "client_cpu": null,
+ "glass_p50": null,
+ "glass_p95": null,
+ "fps_barcode": null,
+ "longest_freeze_ms": null,
+ "freezes_over_500ms": null,
+ "note": "Barcode not recoverable under 1% TCP chunk-loss + dense scrolling text; stream too degraded for the probe (repeated 30s waits). Qualitatively: heavy blocking/tearing, multip-second stalls."
+}

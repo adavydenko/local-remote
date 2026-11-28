@@ -1,0 +1,49 @@
+netem_tcp: 127.0.0.1:41999 -> SO_ORIGINAL_DST | original_dst=true | delay 15 ms each way, chunk-loss 1%, rate 10 Mbit/s, queue 50 ms
+netem_tcp: accept 10.99.0.3:41495
+netem_tcp: accept 10.99.0.3:39975
+[c->u] sent 6 lost 0 queue-dropped 0
+[u->c] sent 62 lost 1 queue-dropped 0
+netem_tcp: accept 10.99.0.3:41727
+[c->u] sent 5 lost 0 queue-dropped 0
+[u->c] sent 63 lost 1 queue-dropped 0
+[u->c] sent 62 lost 1 queue-dropped 0
+[c->u] sent 6 lost 0 queue-dropped 0
+netem_tcp: accept 10.99.0.3:40837
+[c->u] sent 5 lost 0 queue-dropped 0
+[u->c] sent 62 lost 1 queue-dropped 0
+[u->c] sent 63 lost 1 queue-dropped 0
+[c->u] sent 5 lost 0 queue-dropped 0
+netem_tcp: accept 10.99.0.3:45521
+[c->u] sent 6 lost 0 queue-dropped 0
+[u->c] sent 62 lost 1 queue-dropped 0
+[c->u] sent 5 lost 0 queue-dropped 0
+[u->c] sent 63 lost 1 queue-dropped 0
+[u->c] sent 62 lost 1 queue-dropped 0
+[c->u] sent 5 lost 0 queue-dropped 0
+netem_tcp: accept 10.99.0.3:40473
+[c->u] sent 5 lost 0 queue-dropped 0
+[u->c] sent 63 lost 1 queue-dropped 0
+[c->u] sent 5 lost 0 queue-dropped 0
+[u->c] sent 62 lost 1 queue-dropped 0
+[u->c] sent 62 lost 1 queue-dropped 0
+[c->u] sent 6 lost 0 queue-dropped 0
+[c->u] sent 5 lost 0 queue-dropped 0
+[u->c] sent 63 lost 1 queue-dropped 0
+netem_tcp: accept 10.99.0.3:44767
+[c->u] sent 5 lost 0 queue-dropped 0
+[u->c] sent 62 lost 1 queue-dropped 0
+[c->u] sent 6 lost 0 queue-dropped 0
+[u->c] sent 62 lost 1 queue-dropped 0
+[u->c] sent 63 lost 1 queue-dropped 0
+[c->u] sent 5 lost 0 queue-dropped 0
+[u->c] sent 62 lost 1 queue-dropped 0
+[c->u] sent 5 lost 0 queue-dropped 0
+netem_tcp: accept 10.99.0.3:45293
+[c->u] sent 6 lost 0 queue-dropped 0
+[u->c] sent 62 lost 1 queue-dropped 0
+[c->u] sent 5 lost 0 queue-dropped 0
+[u->c] sent 63 lost 1 queue-dropped 0
+[c->u] sent 5 lost 0 queue-dropped 0
+[u->c] sent 63 lost 1 queue-dropped 0
+[c->u] sent 5 lost 0 queue-dropped 0
+[u->c] sent 62 lost 1 queue-dropped 0
